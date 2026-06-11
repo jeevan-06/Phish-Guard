@@ -87,7 +87,7 @@ class TestBuildFeatureMatrix:
             }
         )
         feat_df = build_feature_matrix(df, use_network=False, fetch_pages=False)
-        feature_cols = [c for c in feat_df.columns if c not in ("label", "url")]
+        feature_cols = [c for c in feat_df.columns if c not in ("label", "url", "raw_text")]
         for col in feature_cols:
             assert pd.api.types.is_numeric_dtype(feat_df[col]), f"{col} not numeric"
 
@@ -96,7 +96,7 @@ class TestSplitAndScale:
     def test_shapes(self):
         df = generate_synthetic_dataset(n_samples=500)
         feat_df = build_feature_matrix(df, use_network=False, fetch_pages=False)
-        X_train, X_test, y_train, y_test, feat_names, scaler = split_and_scale(feat_df)
+        X_train, X_test, y_train, y_test, feat_names, scaler, vectorizer = split_and_scale(feat_df)
         assert X_train.shape[0] + X_test.shape[0] == len(feat_df)
         assert X_train.shape[1] == X_test.shape[1]
         assert X_train.shape[1] == len(feat_names)
@@ -104,7 +104,7 @@ class TestSplitAndScale:
     def test_scaled_range(self):
         df = generate_synthetic_dataset(n_samples=500)
         feat_df = build_feature_matrix(df, use_network=False, fetch_pages=False)
-        X_train, X_test, y_train, y_test, _, _ = split_and_scale(feat_df)
+        X_train, X_test, y_train, y_test, _, _, _ = split_and_scale(feat_df)
         # After StandardScaler, training set should have ~zero mean
         col_means = np.abs(X_train.mean(axis=0))
         assert col_means.mean() < 0.1, "Training data not zero-mean after scaling"
@@ -118,7 +118,7 @@ class TestFullPipeline:
         df = generate_synthetic_dataset(n_samples=1000)
         df = clean_dataset(df)
         feat_df = build_feature_matrix(df, use_network=False, fetch_pages=False)
-        X_train, X_test, y_train, y_test, feat_names, scaler = split_and_scale(feat_df)
+        X_train, X_test, y_train, y_test, feat_names, scaler, vectorizer = split_and_scale(feat_df)
         # Train only fast models for CI speed
         from sklearn.ensemble import RandomForestClassifier
 
