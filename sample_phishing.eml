@@ -1,0 +1,17 @@
+From: security-alert@paypa1-secure.com
+To: victim@example.com
+Subject: URGENT: Your PayPal account has been suspended
+Date: Wed, 04 Jun 2025 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<html>
+<body>
+<p>Dear Customer,</p>
+<p>Your account has been suspended. Click below to verify immediately:</p>
+<a href="http://paypal-secure-verify.xyz/login?token=abc123">Verify Now</a>
+<p>Also check: http://amaz0n-account-update.tk/confirm</p>
+<p>Or visit: https://192.168.1.1/secure/banking</p>
+<p>Regards, Security Team</p>
+</body>
+</html>

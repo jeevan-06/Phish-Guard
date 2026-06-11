@@ -1,0 +1,83 @@
+feature,importance
+tfidf_login,0.075
+tfidf_account password,0.07353970036137608
+tfidf_password update,0.07085227272727272
+tfidf_blog,0.06211273407062275
+tfidf_services,0.055
+tfidf_password,0.055
+tfidf_faq,0.05493337652369725
+tfidf_contact blog,0.05467297120103282
+tfidf_account,0.04849366366816408
+tfidf_verify,0.047729722865161514
+tfidf_products services,0.043157305691279346
+tfidf_secure account,0.04249284232404461
+tfidf_contact,0.042299358427718675
+tfidf_products,0.04047500262886798
+tfidf_login verify,0.03745006561382868
+tfidf_update,0.035
+tfidf_update signin,0.035
+tfidf_secure,0.03409729270662296
+tfidf_signin,0.032726336312376134
+tfidf_verify secure,0.02
+digit_to_letter_ratio,0.01667261475311567
+url_length,0.007429037474415847
+count_digits,0.005153466594933915
+hostname_length,0.003751930996022559
+count_dots,0.0035161119503589566
+url_entropy,0.0018234576084889833
+path_length,0.0010859688974314164
+has_www,0.0005347666031670531
+count_underscores,0.0
+count_slashes,0.0
+count_hyphens,0.0
+count_equals,0.0
+count_question_marks,0.0
+count_at_symbols,0.0
+subdomain_count,0.0
+has_http,0.0
+has_https,0.0
+has_ip_address,0.0
+count_percent,0.0
+count_exclamation,0.0
+count_ampersands,0.0
+has_shortener,0.0
+hyphen_in_domain,0.0
+domain_token_count,0.0
+is_ip_domain,0.0
+has_asn,0.0
+has_port,0.0
+domain_length,0.0
+has_suspicious_tld,0.0
+digit_in_domain,0.0
+has_login_form,0.0
+meta_tag_count,0.0
+image_count,0.0
+anchor_tag_ratio,0.0
+has_password_field,0.0
+external_script_ratio,0.0
+script_count,0.0
+form_action_external,0.0
+favicon_external,0.0
+external_links_ratio,0.0
+iframe_count,0.0
+is_blacklisted,0.0
+reputation_score,0.0
+reputation_harmless,0.0
+reputation_suspicious,0.0
+reputation_malicious,0.0
+asn_provider_hash,0.0
+asn_org_hash,0.0
+asn_country_hash,0.0
+asn_number,0.0
+has_terms_of_service,0.0
+mailto_count,0.0
+hidden_element_count,0.0
+obfuscated_script_count,0.0
+security_keyword_count,0.0
+urgency_keyword_count,0.0
+title_brand_mismatch,0.0
+title_length,0.0
+brand_keyword_count,0.0
+word_count,0.0
+text_to_html_ratio,0.0
+has_copyright,0.0

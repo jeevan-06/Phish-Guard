@@ -1,0 +1,4 @@
+url,prediction,confidence
+http://amaz0n-account-update.tk/confirm,phishing,1.0
+https://192.168.1.1/secure/banking,phishing,0.645
+http://paypal-secure-verify.xyz/login?token=abc123,phishing,1.0

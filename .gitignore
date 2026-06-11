@@ -1,0 +1,21 @@
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Large files / Reports
+flake8_report.txt
+
+# OS generated
+.DS_Store
+Thumbs.db

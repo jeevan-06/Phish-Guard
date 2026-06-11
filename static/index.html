@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard | Live URL Scan</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🛡️ Phish<span>Guard</span></div>
+        <div class="header-status">
+            <span class="pulse"></span> API Online
+        </div>
+    </header>
+
+    <main>
+        <section class="scan-section">
+            <div class="glass-card main-card">
+                <h1 class="card-title">// INITIATE THREAT SCAN</h1>
+                <p class="card-desc">Enter a URL to perform a deep analysis using 52 engineered features and 5 Machine Learning models.</p>
+                
+                <form id="scanForm" class="scan-form">
+                    <input type="url" id="urlInput" placeholder="https://suspicious-login.xyz/verify?token=abc123" required autocomplete="off" spellcheck="false">
+                    <button type="submit" id="scanBtn">
+                        <span class="btn-text">SCAN</span>
+                        <div class="spinner" id="btnSpinner" style="display: none;"></div>
+                    </button>
+                </form>
+                
+                <div class="sample-btn" id="trySample">🎲 Try Sample Phishing URL</div>
+            </div>
+        </section>
+
+        <section id="resultsSection" class="results-section" style="display: none;">
+            
+            <!-- Verdict Banner -->
+            <div id="verdictBanner" class="verdict-banner">
+                <div class="verdict-icon" id="verdictIcon">🛡️</div>
+                <div class="verdict-info">
+                    <div class="verdict-title" id="verdictTitle">DOMAIN LEGITIMATE</div>
+                    <div class="verdict-url" id="verdictUrl">http://example.com</div>
+                </div>
+            </div>
+
+            <!-- Metrics -->
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value" id="confValue">0%</div>
+                    <div class="metric-label">AI Confidence</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" id="entropyValue">0.0</div>
+                    <div class="metric-label">URL Entropy</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" id="lengthValue">0</div>
+                    <div class="metric-label">Total Length</div>
+                </div>
+            </div>
+
+            <!-- SHAP Chart -->
+            <div class="glass-card chart-card">
+                <h2 class="card-title">// WHY THIS VERDICT? (SHAP EXPLANATION)</h2>
+                <div class="chart-container">
+                    <canvas id="shapChart"></canvas>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Script -->
+    <script src="/static/script.js"></script>
+</body>
+</html>

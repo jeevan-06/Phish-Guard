@@ -1,0 +1,29 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+.env
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+
+# Local Data (exclude raw datasets, but keep the model)
+data/raw/
+data/processed/
+!models/phishing_detector.pkl
+
+# Node/UI
+phishguard-ui/node_modules/
