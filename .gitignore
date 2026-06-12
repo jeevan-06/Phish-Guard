@@ -19,3 +19,5 @@ flake8_report.txt
 # OS generated
 .DS_Store
 Thumbs.db
+*.db
+data/processed/*.csv

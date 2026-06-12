@@ -1,54 +1,54 @@
 feature,importance
-tfidf_login,0.075
-tfidf_account password,0.07353970036137608
-tfidf_password update,0.07085227272727272
-tfidf_blog,0.06211273407062275
-tfidf_services,0.055
-tfidf_password,0.055
-tfidf_faq,0.05493337652369725
-tfidf_contact blog,0.05467297120103282
-tfidf_account,0.04849366366816408
-tfidf_verify,0.047729722865161514
-tfidf_products services,0.043157305691279346
-tfidf_secure account,0.04249284232404461
-tfidf_contact,0.042299358427718675
-tfidf_products,0.04047500262886798
-tfidf_login verify,0.03745006561382868
-tfidf_update,0.035
-tfidf_update signin,0.035
-tfidf_secure,0.03409729270662296
-tfidf_signin,0.032726336312376134
-tfidf_verify secure,0.02
-digit_to_letter_ratio,0.01667261475311567
-url_length,0.007429037474415847
-count_digits,0.005153466594933915
-hostname_length,0.003751930996022559
-count_dots,0.0035161119503589566
-url_entropy,0.0018234576084889833
-path_length,0.0010859688974314164
-has_www,0.0005347666031670531
-count_underscores,0.0
-count_slashes,0.0
-count_hyphens,0.0
-count_equals,0.0
-count_question_marks,0.0
-count_at_symbols,0.0
-subdomain_count,0.0
-has_http,0.0
-has_https,0.0
+digit_in_domain,0.2086318987668324
+has_suspicious_tld,0.14753449584469194
+hostname_length,0.10521132785743156
+tfidf_com,0.09083337690880113
+domain_length,0.08607969730845431
+path_length,0.056636330955246075
+tfidf_ref,0.056458676999483474
+count_equals,0.034905249883266806
+reputation_suspicious,0.033290134585008214
+reputation_score,0.03187051079691202
+count_question_marks,0.02277698334856673
+has_http,0.021870746309083595
+has_https,0.015631152970236064
+count_ampersands,0.011781663468106524
+count_slashes,0.00886108817305508
+count_digits,0.008489589991879685
+asn_number,0.0076635040976852095
+tfidf_verify,0.006370343429948939
+digit_to_letter_ratio,0.0061293047768022375
+hyphen_in_domain,0.006115320818380496
+url_length,0.0037237198483759844
+tfidf_work,0.0029465793653414606
+tfidf_confirm,0.0029086941463827226
+tfidf_token,0.0027790516359818985
+tfidf_tk,0.0026708382064670457
+tfidf_id,0.0024217628848808444
+url_entropy,0.0022851964049753425
+tfidf_paypal,0.002222944238140531
+tfidf_ml,0.001311619433430186
+tfidf_account update,0.0011817745246560354
+tfidf_signin,0.0011573855740495257
+tfidf_click,0.0011571825209819512
+tfidf_xyz,0.0011556251326010475
+tfidf_secure,0.0008185950532713608
+tfidf_login,0.0007950105782168391
+count_hyphens,0.0006202785799104821
+subdomain_count,0.0005485258942842948
+count_dots,0.00038197632277308557
+tfidf_account,0.00037129432431949356
+domain_token_count,0.0003709977219576652
+tfidf_banking,0.000317325614184064
+tfidf_banking login,0.000270344492141892
+tfidf_update,0.00021089193194281504
+is_blacklisted,0.0002008618441633195
+reputation_malicious,3.012643669746166e-05
 has_ip_address,0.0
+count_underscores,0.0
 count_percent,0.0
 count_exclamation,0.0
-count_ampersands,0.0
-has_shortener,0.0
-hyphen_in_domain,0.0
-domain_token_count,0.0
-is_ip_domain,0.0
-has_asn,0.0
-has_port,0.0
-domain_length,0.0
-has_suspicious_tld,0.0
-digit_in_domain,0.0
+count_at_symbols,0.0
 has_login_form,0.0
 meta_tag_count,0.0
 image_count,0.0
@@ -60,15 +60,15 @@ form_action_external,0.0
 favicon_external,0.0
 external_links_ratio,0.0
 iframe_count,0.0
-is_blacklisted,0.0
-reputation_score,0.0
 reputation_harmless,0.0
-reputation_suspicious,0.0
-reputation_malicious,0.0
-asn_provider_hash,0.0
-asn_org_hash,0.0
+has_asn,0.0
 asn_country_hash,0.0
-asn_number,0.0
+asn_org_hash,0.0
+asn_provider_hash,0.0
+is_ip_domain,0.0
+has_www,0.0
+has_shortener,0.0
+has_port,0.0
 has_terms_of_service,0.0
 mailto_count,0.0
 hidden_element_count,0.0

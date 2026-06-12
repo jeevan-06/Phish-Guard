@@ -42,7 +42,12 @@ def _extract_domain(url: str) -> str:
     """Return the registered domain (e.g. 'google.com') from a URL."""
     if _TLDEXTRACT_AVAILABLE:
         ext = tldextract.extract(url)
-        return f"{ext.domain}.{ext.suffix}" if ext.suffix else ext.domain
+        if ext.suffix:
+            return f"{ext.domain}.{ext.suffix}"
+        elif ext.subdomain:
+            return f"{ext.subdomain}.{ext.domain}"
+        else:
+            return ext.domain
     # Fallback: naive netloc strip
     try:
         netloc = urlparse(url).netloc.split(":")[0]

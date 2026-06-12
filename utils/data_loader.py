@@ -208,9 +208,9 @@ def build_feature_matrix(
         else:
             feat.update(extract_page_features("", url))
             feat.update(extract_content_features("", url))
-            # Inject mock text so TF-IDF can train even offline
-            mock_text = "login verify secure account password update signin" if label == 1 else "about products services contact blog faq"
-            feat["raw_text"] = mock_text
+            # Fallback: extract pseudo-text from the URL string
+            pseudo_text = url.replace("/", " ").replace("-", " ").replace(".", " ").replace("http", "").replace("https", "").replace("www", "")
+            feat["raw_text"] = pseudo_text
 
         feat[LABEL_COL] = label
         feat[URL_COL] = url
@@ -344,21 +344,27 @@ def generate_synthetic_dataset(
     paths = [
         "",
         "/about",
-        "/products",
-        "/services",
-        "/contact",
-        "/blog",
-        "/news",
-        "/faq",
-        "/support",
+        "/products/new-arrivals",
+        "/services/consulting",
+        "/contact-us/support",
+        "/blog/article-1234",
+        "/news/technology",
+        "/faq/questions",
+        "/support/helpdesk",
         "/login",
+        "/category/subcategory/item",
+        "/articles/cybersecurity/what-is-phishing",
+        "/docs/api/v1/endpoints",
+        "/user/profile/settings",
     ]
 
     for _ in range(half):
         domain = rng.choice(legit_domains)
         path = rng.choice(paths)
         scheme = "https://"
-        records.append({"url": f"{scheme}{domain}{path}", "label": 0})
+        # Add random query param to ensure uniqueness and prevent drop_duplicates from removing them
+        rnd_query = f"?ref={rng.integers(1000, 9999)}" if rng.random() < 0.5 else ""
+        records.append({"url": f"{scheme}{domain}{path}{rnd_query}", "label": 0})
 
     # --- Phishing URLs ---
     phishing_tlds = [".xyz", ".tk", ".ml", ".top", ".click", ".work"]
